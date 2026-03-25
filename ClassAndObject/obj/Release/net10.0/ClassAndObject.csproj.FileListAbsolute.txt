@@ -1,0 +1,14 @@
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/bin/Release/net10.0/ClassAndObject
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/bin/Release/net10.0/ClassAndObject.deps.json
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/bin/Release/net10.0/ClassAndObject.runtimeconfig.json
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/bin/Release/net10.0/ClassAndObject.dll
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/bin/Release/net10.0/ClassAndObject.pdb
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/ClassAndObject.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/ClassAndObject.AssemblyInfoInputs.cache
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/ClassAndObject.AssemblyInfo.cs
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/ClassAndObject.csproj.CoreCompileInputs.cache
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/ClassAndObject.dll
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/refint/ClassAndObject.dll
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/ClassAndObject.pdb
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/ClassAndObject.genruntimeconfig.cache
+/Users/sonujaishwal/RiderProjects/ConsoleApp4/ClassAndObject/obj/Release/net10.0/ref/ClassAndObject.dll
